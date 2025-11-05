@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="Books.xsl"?>
+<!DOCTYPE library SYSTEM "Books.dtd">
+<library>
+  <book id="b3">
+    <title>AI for Beginners</title>
+    <authors>
+      <author>
+        <firstname>Arpit</firstname>
+        <lastname>Prabhakar</lastname>
+        <affiliation>AI Research Lab</affiliation>
+      </author>
+    </authors>
+    <isbn>978-0-33333-444-5</isbn>
+    <subject>Artificial Intelligence</subject>
+    <publisher>EduTech</publisher>
+    <pubdate>2023-01-20</pubdate>
+    <pages>350</pages>
+    <language>English</language>
+    <summary>Beginner-friendly guide to AI concepts and tools.</summary>
+  </book>
+</library>

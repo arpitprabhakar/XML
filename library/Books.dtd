@@ -1,0 +1,16 @@
+<!ELEMENT library (book+)>
+<!ELEMENT book (title,authors,isbn,subject,publisher,pubdate,pages,language,summary)>
+<!ATTLIST book id ID #REQUIRED>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT authors (author+)>
+<!ELEMENT author (firstname,lastname,affiliation)>
+<!ELEMENT firstname (#PCDATA)>
+<!ELEMENT lastname (#PCDATA)>
+<!ELEMENT affiliation (#PCDATA)>
+<!ELEMENT isbn (#PCDATA)>
+<!ELEMENT subject (#PCDATA)>
+<!ELEMENT publisher (#PCDATA)>
+<!ELEMENT pubdate (#PCDATA)>
+<!ELEMENT pages (#PCDATA)>
+<!ELEMENT language (#PCDATA)>
+<!ELEMENT summary (#PCDATA)>

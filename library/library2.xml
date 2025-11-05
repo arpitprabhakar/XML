@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE library SYSTEM "library2.dtd">
+<library>
+  <book id="b1">
+    <title>Data Structures in Practice</title>
+    <authors>
+      <author>
+        <firstname>Arpit</firstname>
+        <lastname>Prabhakar</lastname>
+        <affiliation>Dept. of Physics</affiliation>
+      </author>
+    </authors>
+    <isbn>978-0-11111-222-3</isbn>
+    <subject>Quantum Computing</subject>
+    <publisher>SciencePress</publisher>
+    <pubdate>2022-08-15</pubdate>
+    <pages>320</pages>
+    <language>English</language>
+    <summary>Introductory guide to quantum algorithms and their applications.</summary>
+  </book>
+</library>
